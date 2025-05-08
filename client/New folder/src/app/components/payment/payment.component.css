@@ -1,0 +1,177 @@
+.form-container {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    margin: 90px auto;
+   
+  }
+  
+  .form-group {
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+  }
+  
+  .form-group label {
+    color: #333;
+    font-weight: bold;
+    font-size: 18px;
+  }
+  
+  .form-group .col {
+    padding: 0 10px;
+  }
+  
+  input,
+  p-inputMask,
+  p-calendar {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 6px;
+    border: 2px solid #ccc;
+    background-color: #f9f9f9;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: none; /* מסיר כל הצללה שיכולה להופיע */
+border: none;
+  }
+  
+  input:focus,
+  p-inputMask:focus,
+  p-calendar:focus {
+    /* border-color: #e74c3c; */
+    outline: none;
+    box-shadow: 0 0 5px rgba(231, 76, 60, 0.7);
+  }
+  
+  button {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+  }
+  
+  button:hover {
+    background-color: #e74c3c;
+  }
+  
+  button[disabled] {
+    background-color: #ccc;
+  }
+  
+  .row {
+    margin-bottom: 20px;
+  }
+  
+  .row .col {
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .card {
+    background-color: #f9f9f9;
+    border-radius: 6px;
+    padding: 15px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  }
+  
+  p-toast {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+  }
+  
+  /* מסגרת אדומה לדלפק השדה */
+  input:invalid,
+  p-inputMask:invalid,
+  p-calendar:invalid {
+    border-color: #e74c3c !important;
+  }
+  
+  /* הודעות שגיאה */
+  .error-message {
+    color: #e74c3c;
+    font-size: 14px;
+    margin-top: 5px;
+  }
+
+
+  .payment-form-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.form-row {
+    width: 100%;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.font-bold {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.control-label {
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.payment-form-container {
+    max-width: 500px;
+    margin: auto;
+}
+
+.form-row {
+    margin-bottom: 15px;
+}
+
+.credit-card-options, .payment-methods {
+    display: flex;
+    gap: 15px;
+}
+
+.logo {
+    width: 50px;
+    height: auto;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.logo:hover {
+    transform: scale(1.1);
+}
+
+.goToMiddel
+{
+ width: 500px;
+ 
+}
+  

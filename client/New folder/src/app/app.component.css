@@ -1,0 +1,74 @@
+סגנון כללי ל-menubar
+:host ::ng-deep .p-menubar {
+    background-color: white; /* רקע לבן */
+    color: #333; /* טקסט כהה */
+    border: none; /* לא יהיה גבול */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* צללים עדינים */
+    height: 60px; /* גובה מוגדל לסרגל */
+    padding: 0;
+  }
+  
+  /* סגנון לפריט בתפריט */
+  :host ::ng-deep .p-menubar .p-menuitem-link {
+    color: #333; /* צבע טקסט כהה */
+    font-weight: normal;
+    font-size: 16px;
+    padding: 15px 30px; /* ריווח מוגדל כך שיתפסו יותר מקום */
+    display: inline-block;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    border-radius: 0; /* ללא פינות מעוגלות בהתחלה */
+  }
+  
+  /* צבע כאשר המשתמש ריחף מעל פריט בתפריט */
+  :host ::ng-deep .p-menubar .p-menuitem-link:hover {
+    background-color: #f44336; /* אדום בהיר בעת ריחוף */
+    color: white; /* צבע לבן */
+    cursor: pointer; /* הידור כשיש ריחוף */
+  }
+  
+  /* סגנון לפריט פעיל (כאשר המשתמש נמצא על הדף הזה) */
+  :host ::ng-deep .p-menubar .p-menuitem-link.p-highlight {
+    background-color: #f44336; /* אדום בהיר */
+    color: white; /* צבע לבן */
+    font-weight: bold; /* הדגשה */
+    border-radius: 0px; /* אין פינות מעוגלות כאשר זה פעיל */
+  }
+  
+  /* ריווח בין הפריטים */
+  :host ::ng-deep .p-menubar .p-menuitem {
+    margin: 0 10px; /* ריווח ביניהם */
+  }
+  
+  /* סגנון אייקונים של הפריטים */
+  :host ::ng-deep .p-menuitem-link .pi {
+    color: #333; /* צבע אייקונים כהה */
+    margin-right: 8px;
+  }
+  
+  /* שינוי צבע לאייקונים בעת ריחוף או כאשר הם פעילים */
+  :host ::ng-deep .p-menubar .p-menuitem-link:hover .pi,
+  :host ::ng-deep .p-menubar .p-menuitem-link.p-highlight .pi {
+    color: white; /* צבע לבן לאייקונים */
+  }
+  
+  /* התאמת רוחב הסרגל */
+  :host ::ng-deep .p-menubar {
+    width: 100%; /* רוחב מלא */
+    box-sizing: border-box;
+  }
+  
+  /* סגנון נוסף להוספת צללים ומעבר חלק */
+  :host ::ng-deep .p-menubar {
+    transition: box-shadow 0.3s ease;
+  }
+  
+  /* כאשר המשתמש ריחף מעל הסרגל */
+  :host ::ng-deep .p-menubar:hover {
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  }
+  
+  
+  :host ::ng-deep .p-menubar .p-menuitem-link .active-link{
+    background-color: red;
+  }
+  :host ::ng-deep .p-menuitem-link-active { color: red; /* משנה את הצבע של הטקסט */ font-weight: bold; /* הופך את הטקסט לעבה יותר */ border-bottom: 2px solid red; /* מוסיף קו תחתון אדום */ }  

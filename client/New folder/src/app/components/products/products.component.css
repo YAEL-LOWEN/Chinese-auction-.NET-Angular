@@ -1,0 +1,12 @@
+img{
+    width:100px;
+    height: 150px;
+}
+.button-shoppingCart{
+    z-index: 999 !important;
+}
+
+:host ::ng-deep .button-shoppingCart {
+        z-index: 999 !important;
+
+}

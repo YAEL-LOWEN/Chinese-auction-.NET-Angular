@@ -1,0 +1,85 @@
+<div class="form-container">
+    <form #giftForm="ngForm">
+        <div class="row form-group">
+            <div class="col col-4">
+                <label class="control-label">Name*</label>
+            </div>
+            <div class="col">
+                <input pInputText name="name" pSize="large" placeholder="Gift Name" required class="form-control"
+                    [(ngModel)]="selectedGift.name" #name="ngModel" />
+                <div *ngIf="name.invalid && name.touched" class="text-danger">
+                    Name is required.
+                </div>
+            </div>
+        </div>
+
+        <div class="row form-group">
+            <div class="col col-4">
+                <label class="control-label">Donor</label>
+            </div>
+            <div class="col">
+                <p-dropdown required name="donorName" [(ngModel)]="selectedGift.donorName" [options]="DonorListEdit$"
+                    #donorName="ngModel" [showClear]="true" placeholder="Select Donor" class="w-full md:w-56">
+                </p-dropdown>
+                <div *ngIf="donorName.invalid && donorName.touched" class="text-danger">
+                    Donor is required.
+                </div>
+            </div>
+        </div>
+        <div class="row form-group">
+            <div class="col col-4">
+                <label class="control-label">Category</label>
+            </div>
+            <div class="col">
+                <p-dropdown required name="categoryName" [(ngModel)]="selectedGift.categoryName" #title3="ngModel"
+                    [options]="CategoryList$" #categoryName="ngModel" [showClear]="true" placeholder="Select Category"
+                    class="w-full md:w-56">
+                </p-dropdown>
+                <div *ngIf="categoryName.invalid && categoryName.touched" class="text-danger">
+                    Category is required.
+                </div>
+            </div>
+        </div>
+
+        <div class="row form-group">
+            <div class="col col-4">
+                <label class="control-label">Price</label>
+
+            </div>
+            <div class="col">
+                <input required name="price" class="form-control" type="number" [(ngModel)]="selectedGift.price"
+                    pInputText pSize="large" min="50" max="500" #price="ngModel" />
+                <div *ngIf="price.invalid && price.touched" class="text-danger">
+                    Price must be between 50 and 500.
+                </div>
+
+            </div>
+        </div>
+
+        <div class="row form-group">
+            <div class="col col-4">
+                <label class="control-label">Image</label>
+            </div>
+            <div class="col">
+
+                <input required name="image" class="form-control" type="text" [(ngModel)]="selectedGift.image"
+                    #image="ngModel" pSize="large" pInputText pSize="large" />
+                <div *ngIf="image.invalid && image.touched" class="text-danger">
+                    Image is required.
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col">
+                <button [disabled]="giftForm.invalid" pButton type="button" label="Save" (click)="save()"></button>
+            </div>
+            <div class="col">
+                <button pButton type="button" label="Cancel" (click)="cancel()"></button>
+            </div>
+        </div>
+
+
+    </form>
+    <p-toast></p-toast>
+</div>

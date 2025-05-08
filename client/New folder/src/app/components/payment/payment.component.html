@@ -1,0 +1,109 @@
+<div class="form-container">
+  <form [formGroup]="paymentForm" (ngSubmit)="pay()">
+
+    <div class="row form-group">
+      <div class="col col-4">
+        <label class="control-label">Total Amount</label>
+
+      </div>
+      <div class="col">
+
+        <span>{{totalPrice}}</span>
+      </div>
+    </div>
+    <div class="form-row">
+      <span class="font-bold">Card Type</span>
+      <div class="credit-card-options">
+        <div class="option" (click)="selectCardType('Visa'); selectedCardType = 'Visa'">
+          <img [src]="'pictures/amazon.jpg'" width="100" class="shadow-4" style="justify-content: center;" />
+        </div>
+        <div class="option" (click)="selectCardType('Isracard'); selectedCardType = 'Isracard'">
+          <img [src]="'pictures/visa.jpg'" width="100" class="shadow-4" style="justify-content: center;" />
+        </div>
+        <div class="option" (click)="selectCardType('MasterCard'); selectedCardType = 'MasterCard'">
+          <img [src]="'pictures/mastercard.png'" width="100" class="shadow-4" style="justify-content: center;" />
+        </div>
+      </div>
+    </div>
+
+    <div *ngIf="selectedCardType">
+      <div class="row form-group">
+        <div class="col col-4">
+          <span class="font-bold">Name Card Holder</span>
+          
+          <input class="goToMiddel" pInputText type="text" pInputText placeholder="Enter name" class="form-control" pattern="[A-Za-z ]+"
+            title="Only letters are allowed" required />
+
+        </div>
+      </div>
+
+      <div class="row form-group">
+        <div class="col col-4">
+          <label class="control-label">Card Number</label>
+        </div>
+        <div class="col">
+          <p-inputMask mask="9999-9999-9999-9999" placeholder="9999-9999-9999-9999"
+            formControlName="cardNumber"></p-inputMask>
+          <div *ngIf="paymentForm.controls['cardNumber'].invalid && paymentForm.controls['cardNumber'].touched"
+            class="error-message">
+            Please enter a valid card number.
+          </div>
+        </div>
+      </div>
+
+      <div class="row form-group">
+        <div class="col col-4">
+          <label class="control-label">Expiration Date</label>
+        </div>
+        <div class="col">
+
+          <p-calendar formControlName="expirationDate" [(ngModel)]="date" view="month" dateFormat="mm/yy"
+            [readonlyInput]="true"></p-calendar>
+          <div *ngIf="paymentForm.controls['expirationDate'].invalid && paymentForm.controls['expirationDate'].touched"
+            class="error-message">
+            Please select an expiration date.
+          </div>
+        </div>
+      </div>
+
+
+      <div class="row form-group">
+        <div class="col col-4">
+          <label class="control-label">CVV</label>
+        </div>
+        <div class="col">
+          <input type="text" pInputText formControlName="cvv" placeholder="0-0-0" maxlength="3" />
+          <div *ngIf="paymentForm.controls['cvv'].invalid && paymentForm.controls['cvv'].touched" class="error-message">
+            Please enter a valid CVV (3 digits).
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="form-row">
+      <span class="font-bold">Payment Options</span>
+      <div class="payment-methods">
+        <div class="method" (click)="payWithGoogle()"></div>
+        <div class="method">
+          <a href="https://www.paypal.com/in/webapps/mpp/paypal-popup" title="How PayPal Works"
+            onclick="window.open('https://www.paypal.com/in/webapps/mpp/paypal-popup', 'WIPaypal', 'toolbar=no, location=no, directories=no, status=no, menubar=no, scrollbars=yes, resizable=yes, width=1060, height=700'); return false;">
+            <img src="https://www.paypalobjects.com/webstatic/en_US/i/buttons/buy-logo-large.png"
+              alt="Buy now with PayPal" />
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="col">
+        <button pButton type="submit" [disabled]="paymentForm.invalid" label="Confirm"></button>
+
+      </div>
+      <div class="col">
+        <button pButton type="button" label="Cancel" (click)="cancel()"></button>
+      </div>
+    </div>
+
+
+  </form>
+  <p-toast></p-toast>
+</div>

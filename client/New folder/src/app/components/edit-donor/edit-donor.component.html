@@ -1,0 +1,73 @@
+<div class="form-container">
+    <form #donorForm="ngForm">
+        <div class="row form-group">
+            <div class="col col-4">
+                <label class="control-label">donor Name</label>
+            </div>
+            <div class="col">
+
+                <input pInputText name="title1" pSize="large" placeholder=" donor Name" class="form-control"
+                    [(ngModel)]="selectedDonor.fullName" #title1="ngModel" />
+
+            </div>
+        </div>
+
+
+        <div class="row form-group">
+            <div class="col col-4">
+                <label class="control-label"> Id</label>
+            </div>
+            <div class="col">
+
+                <input pInputText name="title" pSize="large" placeholder=" Id" required class="form-control"
+                    [(ngModel)]="selectedDonor.numberID" #id="ngModel" pattern="^\d{9}$" />
+                <div *ngIf="id.invalid && id.touched" class="text-danger">
+                    תעודת זהות חייבת להיות 9 ספרות
+                </div>
+            </div>
+        </div>
+
+
+        <div class="row form-group">
+            <div class="col col-4">
+                <label class="control-label">Email</label>
+            </div>
+            <div class="col">
+                <input name="email" class="form-control" type="email" placeholder="Email"
+                    [(ngModel)]="selectedDonor.email" #email="ngModel" pInputText pSize="large"
+                    pattern="^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$" />
+                <div *ngIf="email.invalid && email.touched" class="text-danger">
+                    יש להזין כתובת מייל תקינה
+                </div>
+            </div>
+        </div>
+
+
+        <div class="row form-group">
+            <div class="col col-4">
+                <label class="control-label">phone Number</label>
+            </div>
+            <div class="col">
+
+                <input name="phoneNumber" class="form-control" type="text" placeholder="Phone Number"
+                    [(ngModel)]="selectedDonor.phoneNumber" #phoneNumber="ngModel" pSize="large" pInputText
+                    minlength="10" maxlength="14" />
+                <div *ngIf="phoneNumber.invalid && phoneNumber.touched" class="text-danger">
+                    מספר טלפון חייב להיות בין 10 ל-14 ספרות
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col">
+                <button [disabled]="donorForm.invalid" pButton type="button" label="save" (click)="save()"></button>
+            </div>
+            <div class="col">
+                <button pButton type="button" label="cancel" (click)="cancel()"></button>
+            </div>
+        </div>
+
+
+    </form>
+    <p-toast></p-toast>
+</div>

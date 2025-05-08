@@ -1,0 +1,102 @@
+<div class="form-container">
+    <form [formGroup]="frmGift">
+        <div class="row form-group">
+            <div class="col col-4">
+                <label class="control-label">שם</label>
+                @if(frmGift.controls['name'].errors){
+                <span *ngIf="frmGift.controls['name'].errors['required']">חובה להכניס שם </span>}
+            </div>
+            <div class="col">
+                <input pInputText formControlName="name" pSize="large" placeholder="שם מתנה" required
+                    class="form-control"
+                    [class.border-danger]="frmGift.controls['name'].errors && frmGift.controls['name'].touched" />
+
+            </div>
+        </div>
+
+        <div class="row form-group">
+            <div class="col col-4">
+                <label class="control-label">תורם</label>
+                @if(frmGift.controls['donorName'].errors){
+                <span *ngIf="frmGift.controls['donorName'].errors['required']">חובה להכניס תורם </span>}
+            </div>
+            <div class="col">
+                <p-dropdown [options]="DonorList$" formControlName="donorName" optionLabel="name" [showClear]="true"
+                    placeholder="בחר תורם" class="w-full md:w-56">
+                </p-dropdown>
+            </div>
+        </div>
+
+        <div class="row form-group">
+            <div class="col col-4">
+                <label class="control-label">קטגוריה</label>
+                @if(frmGift.controls['categoryName'].errors){
+                <span *ngIf="frmGift.controls['categoryName'].errors['required']">חובה להכניס קטגוריה </span>}
+            </div>
+            <div class="col">
+                <p-dropdown [options]="CategoryList$" formControlName="categoryName" optionLabel="name"
+                    [showClear]="true" placeholder="בחר קטגוריה" class="w-full md:w-56">
+                </p-dropdown>
+            </div>
+        </div>
+        <div class="row form-group">
+            <div class="col col-4">
+                <label class="control-label">מחיר</label>
+                @if(frmGift.controls['price'].errors){
+                <span *ngIf="frmGift.controls['price'].errors['required']">חובה להכניס מחיר</span>
+                <span *ngIf="frmGift.controls['price'].errors['min']"> נדרש מחיר יותר גבוה</span>
+                <span *ngIf="frmGift.controls['price'].errors['max']"> נדרש מחיר יותר נמוך</span>
+                }
+            </div>
+            <div class="col">
+                <input pInputText formControlName="price" pSize="large" placeholder="מחיר" class="form-control"
+                    [class.border-danger]="frmGift.controls['price'].errors && frmGift.controls['price'].touched" />
+            </div>
+        </div>
+
+       <div class="row form-group">
+            <div class="col col-4">
+                <label class="control-label">תמונה</label>
+                
+       
+                </div>
+                <div class="card flex justify-content-center">
+                  <p-toast></p-toast>
+              
+                  <p-fileUpload 
+                    mode="basic" 
+                    name="demo[]" 
+                    [maxFileSize]="2097152" 
+                    chooseIcon="pi pi-upload" 
+                    accept="image/*" 
+                    (onSelect)="onFileSelect($event)"  
+                    [auto]="true" 
+                    chooseLabel="Browse">
+                  </p-fileUpload>
+                </div>
+                <!--  -->
+                <!-- הצגת התמונה הנבחרת כ-preview -->
+                <div *ngIf="previewUrl" class="image-preview" style="margin-top: 10px;">
+                  <img 
+                    [src]="previewUrl" 
+                    alt="Preview" 
+                    style="width: 100px; height: 100px; object-fit: cover; border: 1px solid #ccc;" />
+  
+   <!-- ////// -->
+   </div>
+        </div> 
+
+        <div class="row">
+            <div class="col">
+                <button pButton type="button" label="שמירה" (click)="save()" [disabled]="!frmGift.valid"></button>
+
+            </div>
+            <div class="col">
+                <button pButton type="button" label="ביטול" (click)="cancel()"></button>
+            </div>
+        </div>
+
+
+    </form>
+    <p-toast></p-toast>
+</div>

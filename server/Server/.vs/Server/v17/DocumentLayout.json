@@ -1,0 +1,961 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\custommiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\custommiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\controllers\\giftcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\controllers\\giftcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\services\\giftservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\services\\giftservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\repository\\giftrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\repository\\giftrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\controllers\\donorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\controllers\\donorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\repository\\donorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\repository\\donorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\services\\donorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\services\\donorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\repository\\shoppingcartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\repository\\shoppingcartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\services\\shoppingcartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\services\\shoppingcartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\controllers\\shoppingcartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\controllers\\shoppingcartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\repository\\ishoppingcartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\repository\\ishoppingcartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\controllers\\purchasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\controllers\\purchasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\services\\purchasservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\services\\purchasservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\winner||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\winner||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\sumtotal.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\sumtotal.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\models\\shoppingcart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\models\\shoppingcart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\models\\purchase\u0026buyer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\models\\purchase\u0026buyer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\models\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\models\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\models\\maildata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\models\\maildata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\models\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\models\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\models\\fullgift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\models\\fullgift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\models\\donorwithgifts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\models\\donorwithgifts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\repository\\purchasrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\repository\\purchasrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\models\\donor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\models\\donor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\models\\gift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\models\\gift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\services\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\services\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\repository\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\repository\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\logs\\log20250122.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\logs\\log20250122.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\controllers\\mailcontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\controllers\\mailcontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\winner.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\winner.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\services\\ishoppingcartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\services\\ishoppingcartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\logs\\log20250121.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\logs\\log20250121.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\logs\\log20250120.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\logs\\log20250120.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\services\\ipurchasservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\services\\ipurchasservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\services\\igiftservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\services\\igiftservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\services\\idonorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\services\\idonorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\services\\mailservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\services\\mailservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\services\\fileloggerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\services\\fileloggerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\services\\imailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\services\\imailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\repository\\idonorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\repository\\idonorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\repository\\igiftrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\repository\\igiftrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\repository\\ipurchasrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\repository\\ipurchasrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\models\\mailsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\models\\mailsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\models\\winnerdetalis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\models\\winnerdetalis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\models\\purchas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\models\\purchas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\models\\giftpurchase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\models\\giftpurchase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\migrations\\20250105125226_05012025.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\migrations\\20250105125226_05012025.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|c:\\users\\327737052\\desktop\\project\\server\\server\\server\\models\\fullshoppingcart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\models\\fullshoppingcart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ShoppingCartRepository.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Repository\\ShoppingCartRepository.cs",
+              "RelativeDocumentMoniker": "Server\\Repository\\ShoppingCartRepository.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Repository\\ShoppingCartRepository.cs",
+              "RelativeToolTip": "Server\\Repository\\ShoppingCartRepository.cs",
+              "ViewState": "AQIAABgAAAAAAAAAAAAowCAAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-04T20:53:52.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ShoppingCartService.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Services\\ShoppingCartService.cs",
+              "RelativeDocumentMoniker": "Server\\Services\\ShoppingCartService.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Services\\ShoppingCartService.cs",
+              "RelativeToolTip": "Server\\Services\\ShoppingCartService.cs",
+              "ViewState": "AQIAABkAAAAAAAAAAAAgwC8AAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-14T13:19:49.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GiftController.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Controllers\\GiftController.cs",
+              "RelativeDocumentMoniker": "Server\\Controllers\\GiftController.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Controllers\\GiftController.cs",
+              "RelativeToolTip": "Server\\Controllers\\GiftController.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAACoAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T10:46:40.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DonorController.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Controllers\\DonorController.cs",
+              "RelativeDocumentMoniker": "Server\\Controllers\\DonorController.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Controllers\\DonorController.cs",
+              "RelativeToolTip": "Server\\Controllers\\DonorController.cs",
+              "ViewState": "AQIAABgAAAAAAAAAAAAowCoAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T22:16:33.628Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DonorService.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Services\\DonorService.cs",
+              "RelativeDocumentMoniker": "Server\\Services\\DonorService.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Services\\DonorService.cs",
+              "RelativeToolTip": "Server\\Services\\DonorService.cs",
+              "ViewState": "AQIAACYAAAAAAAAAAADwv0YAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T22:16:33.66Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DonorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Repository\\DonorRepository.cs",
+              "RelativeDocumentMoniker": "Server\\Repository\\DonorRepository.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Repository\\DonorRepository.cs",
+              "RelativeToolTip": "Server\\Repository\\DonorRepository.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAADwvzAAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T22:27:37.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CustomMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\CustomMiddleware.cs",
+              "RelativeDocumentMoniker": "Server\\CustomMiddleware.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\CustomMiddleware.cs",
+              "RelativeToolTip": "Server\\CustomMiddleware.cs",
+              "ViewState": "AQIAAC4AAAAAAAAAAAAUwEEAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T08:07:02.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GiftService.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Services\\GiftService.cs",
+              "RelativeDocumentMoniker": "Server\\Services\\GiftService.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Services\\GiftService.cs",
+              "RelativeToolTip": "Server\\Services\\GiftService.cs",
+              "ViewState": "AQIAAB4AAAAAAAAAAAAswD0AAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T17:39:20.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GiftRepository.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Repository\\GiftRepository.cs",
+              "RelativeDocumentMoniker": "Server\\Repository\\GiftRepository.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Repository\\GiftRepository.cs",
+              "RelativeToolTip": "Server\\Repository\\GiftRepository.cs",
+              "ViewState": "AQIAAEMAAAAAAAAAAADwv2AAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-04T21:38:09.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ShoppingCartController.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Controllers\\ShoppingCartController.cs",
+              "RelativeDocumentMoniker": "Server\\Controllers\\ShoppingCartController.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Controllers\\ShoppingCartController.cs",
+              "RelativeToolTip": "Server\\Controllers\\ShoppingCartController.cs",
+              "ViewState": "AQIAAB4AAAAAAAAAAAAowAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T10:46:40.532Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IShoppingCartRepository.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Repository\\IShoppingCartRepository.cs",
+              "RelativeDocumentMoniker": "Server\\Repository\\IShoppingCartRepository.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Repository\\IShoppingCartRepository.cs",
+              "RelativeToolTip": "Server\\Repository\\IShoppingCartRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-21T14:26:51.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PurchaseController.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Controllers\\PurchaseController.cs",
+              "RelativeDocumentMoniker": "Server\\Controllers\\PurchaseController.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Controllers\\PurchaseController.cs",
+              "RelativeToolTip": "Server\\Controllers\\PurchaseController.cs",
+              "ViewState": "AQIAAD4AAAAAAAAAAAAswFwAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T10:46:40.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "winner",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\winner",
+              "RelativeDocumentMoniker": "Server\\winner",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\winner",
+              "RelativeToolTip": "Server\\winner",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-01-16T12:38:00.515Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "sumTotal.txt",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\sumTotal.txt",
+              "RelativeDocumentMoniker": "Server\\sumTotal.txt",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\sumTotal.txt",
+              "RelativeToolTip": "Server\\sumTotal.txt",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-01-22T10:09:23.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Repository\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Server\\Repository\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Repository\\UserRepository.cs",
+              "RelativeToolTip": "Server\\Repository\\UserRepository.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAB0AAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-08T15:18:03.462Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PurchasService.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Services\\PurchasService.cs",
+              "RelativeDocumentMoniker": "Server\\Services\\PurchasService.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Services\\PurchasService.cs",
+              "RelativeToolTip": "Server\\Services\\PurchasService.cs",
+              "ViewState": "AQIAAHoAAAAAAAAAAAAgwJsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-14T11:35:20.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ShoppingCart.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Models\\ShoppingCart.cs",
+              "RelativeDocumentMoniker": "Server\\Models\\ShoppingCart.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Models\\ShoppingCart.cs",
+              "RelativeToolTip": "Server\\Models\\ShoppingCart.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-22T10:13:49.504Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Purchase\u0026Buyer.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Models\\Purchase\u0026Buyer.cs",
+              "RelativeDocumentMoniker": "Server\\Models\\Purchase\u0026Buyer.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Models\\Purchase\u0026Buyer.cs",
+              "RelativeToolTip": "Server\\Models\\Purchase\u0026Buyer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-12T17:00:46.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Manager.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Models\\Manager.cs",
+              "RelativeDocumentMoniker": "Server\\Models\\Manager.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Models\\Manager.cs",
+              "RelativeToolTip": "Server\\Models\\Manager.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-22T10:13:41.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DonorWithGifts.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Models\\DonorWithGifts.cs",
+              "RelativeDocumentMoniker": "Server\\Models\\DonorWithGifts.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Models\\DonorWithGifts.cs",
+              "RelativeToolTip": "Server\\Models\\DonorWithGifts.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-03T00:11:36.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "PurchasRepository.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Repository\\PurchasRepository.cs",
+              "RelativeDocumentMoniker": "Server\\Repository\\PurchasRepository.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Repository\\PurchasRepository.cs",
+              "RelativeToolTip": "Server\\Repository\\PurchasRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB8AAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-16T12:37:47.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Donor.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Models\\Donor.cs",
+              "RelativeDocumentMoniker": "Server\\Models\\Donor.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Models\\Donor.cs",
+              "RelativeToolTip": "Server\\Models\\Donor.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T22:22:29.495Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Gift.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Models\\Gift.cs",
+              "RelativeDocumentMoniker": "Server\\Models\\Gift.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Models\\Gift.cs",
+              "RelativeToolTip": "Server\\Models\\Gift.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-09T11:31:29.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Server\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Models\\Category.cs",
+              "RelativeToolTip": "Server\\Models\\Category.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-09T12:03:05.092Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FullGift.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Models\\FullGift.cs",
+              "RelativeDocumentMoniker": "Server\\Models\\FullGift.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Models\\FullGift.cs",
+              "RelativeToolTip": "Server\\Models\\FullGift.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T09:49:32.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Login.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Models\\Login.cs",
+              "RelativeDocumentMoniker": "Server\\Models\\Login.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Models\\Login.cs",
+              "RelativeToolTip": "Server\\Models\\Login.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T13:47:57.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MailData.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Models\\MailData.cs",
+              "RelativeDocumentMoniker": "Server\\Models\\MailData.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Models\\MailData.cs",
+              "RelativeToolTip": "Server\\Models\\MailData.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-18T21:51:12.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Server\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\appsettings.Development.json",
+              "RelativeToolTip": "Server\\appsettings.Development.json",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAAABQAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-01-05T12:46:24.06Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "JwtTokenService.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Services\\JwtTokenService.cs",
+              "RelativeDocumentMoniker": "Server\\Services\\JwtTokenService.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Services\\JwtTokenService.cs",
+              "RelativeToolTip": "Server\\Services\\JwtTokenService.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAACAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-16T18:52:26.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "Server\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Services\\UserService.cs",
+              "RelativeToolTip": "Server\\Services\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T13:48:45.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "log20250122.txt",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Logs\\log20250122.txt",
+              "RelativeDocumentMoniker": "Server\\Logs\\log20250122.txt",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Logs\\log20250122.txt",
+              "RelativeToolTip": "Server\\Logs\\log20250122.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-01-22T08:24:13.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Repository\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Server\\Repository\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Repository\\IUserRepository.cs",
+              "RelativeToolTip": "Server\\Repository\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-16T12:57:57.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Server\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Server\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T10:46:50.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Server\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Models\\User.cs",
+              "RelativeToolTip": "Server\\Models\\User.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-08T15:08:12.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "MailController .cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Controllers\\MailController .cs",
+              "RelativeDocumentMoniker": "Server\\Controllers\\MailController .cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Controllers\\MailController .cs",
+              "RelativeToolTip": "Server\\Controllers\\MailController .cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-18T21:59:42.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "winner.txt",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\winner.txt",
+              "RelativeDocumentMoniker": "Server\\winner.txt",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\winner.txt",
+              "RelativeToolTip": "Server\\winner.txt",
+              "ViewState": "AgIAADUAAAAAAAAAAAAAAFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-01-16T12:37:51.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "IShoppingCartService.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Services\\IShoppingCartService.cs",
+              "RelativeDocumentMoniker": "Server\\Services\\IShoppingCartService.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Services\\IShoppingCartService.cs",
+              "RelativeToolTip": "Server\\Services\\IShoppingCartService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-14T13:20:03.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "log20250121.txt",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Logs\\log20250121.txt",
+              "RelativeDocumentMoniker": "Server\\Logs\\log20250121.txt",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Logs\\log20250121.txt",
+              "RelativeToolTip": "Server\\Logs\\log20250121.txt",
+              "ViewState": "AgIAAA8EAAAAAAAAAAAAAAwAAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-01-21T20:08:48.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "log20250120.txt",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Logs\\log20250120.txt",
+              "RelativeDocumentMoniker": "Server\\Logs\\log20250120.txt",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Logs\\log20250120.txt",
+              "RelativeToolTip": "Server\\Logs\\log20250120.txt",
+              "ViewState": "AgIAAJwCAAAAAAAAAAAAALYBAAB1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-01-20T20:02:42.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "IPurchasService.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Services\\IPurchasService.cs",
+              "RelativeDocumentMoniker": "Server\\Services\\IPurchasService.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Services\\IPurchasService.cs",
+              "RelativeToolTip": "Server\\Services\\IPurchasService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAA0AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-16T13:05:56.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "IGiftService.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Services\\IGiftService.cs",
+              "RelativeDocumentMoniker": "Server\\Services\\IGiftService.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Services\\IGiftService.cs",
+              "RelativeToolTip": "Server\\Services\\IGiftService.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAABEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-09T12:12:08.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "IDonorService.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Services\\IDonorService.cs",
+              "RelativeDocumentMoniker": "Server\\Services\\IDonorService.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Services\\IDonorService.cs",
+              "RelativeToolTip": "Server\\Services\\IDonorService.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-04T20:53:23.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Services\\IUserService.cs",
+              "RelativeDocumentMoniker": "Server\\Services\\IUserService.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Services\\IUserService.cs",
+              "RelativeToolTip": "Server\\Services\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-21T15:36:20.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "MailService .cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Services\\MailService .cs",
+              "RelativeDocumentMoniker": "Server\\Services\\MailService .cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Services\\MailService .cs",
+              "RelativeToolTip": "Server\\Services\\MailService .cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAkwEMAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-18T22:02:10.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "FileLoggerService.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Services\\FileLoggerService.cs",
+              "RelativeDocumentMoniker": "Server\\Services\\FileLoggerService.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Services\\FileLoggerService.cs",
+              "RelativeToolTip": "Server\\Services\\FileLoggerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-21T15:17:26.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "IMailService.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Services\\IMailService.cs",
+              "RelativeDocumentMoniker": "Server\\Services\\IMailService.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Services\\IMailService.cs",
+              "RelativeToolTip": "Server\\Services\\IMailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-18T21:54:21.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "IDonorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Repository\\IDonorRepository.cs",
+              "RelativeDocumentMoniker": "Server\\Repository\\IDonorRepository.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Repository\\IDonorRepository.cs",
+              "RelativeToolTip": "Server\\Repository\\IDonorRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-04T20:51:42.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "IGiftRepository.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Repository\\IGiftRepository.cs",
+              "RelativeDocumentMoniker": "Server\\Repository\\IGiftRepository.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Repository\\IGiftRepository.cs",
+              "RelativeToolTip": "Server\\Repository\\IGiftRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAQwAkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-09T12:11:13.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "IPurchasRepository.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Repository\\IPurchasRepository.cs",
+              "RelativeDocumentMoniker": "Server\\Repository\\IPurchasRepository.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Repository\\IPurchasRepository.cs",
+              "RelativeToolTip": "Server\\Repository\\IPurchasRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-16T12:58:57.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Program.cs",
+              "RelativeDocumentMoniker": "Server\\Program.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Program.cs",
+              "RelativeToolTip": "Server\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T23:59:52.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "MailSettings.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Models\\MailSettings.cs",
+              "RelativeDocumentMoniker": "Server\\Models\\MailSettings.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Models\\MailSettings.cs",
+              "RelativeToolTip": "Server\\Models\\MailSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-18T21:40:37.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\appsettings.json",
+              "RelativeDocumentMoniker": "Server\\appsettings.json",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\appsettings.json",
+              "RelativeToolTip": "Server\\appsettings.json",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-01-18T21:36:40.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "WinnerDetalis.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Models\\WinnerDetalis.cs",
+              "RelativeDocumentMoniker": "Server\\Models\\WinnerDetalis.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Models\\WinnerDetalis.cs",
+              "RelativeToolTip": "Server\\Models\\WinnerDetalis.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T14:07:41.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "GiftPurchase.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Models\\GiftPurchase.cs",
+              "RelativeDocumentMoniker": "Server\\Models\\GiftPurchase.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Models\\GiftPurchase.cs",
+              "RelativeToolTip": "Server\\Models\\GiftPurchase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-14T16:29:16.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Purchas.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Models\\Purchas.cs",
+              "RelativeDocumentMoniker": "Server\\Models\\Purchas.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Models\\Purchas.cs",
+              "RelativeToolTip": "Server\\Models\\Purchas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-14T12:51:15.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "20250105125226_05012025.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Migrations\\20250105125226_05012025.cs",
+              "RelativeDocumentMoniker": "Server\\Migrations\\20250105125226_05012025.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Migrations\\20250105125226_05012025.cs",
+              "RelativeToolTip": "Server\\Migrations\\20250105125226_05012025.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T12:52:27.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "FullShoppingCart.cs",
+              "DocumentMoniker": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Models\\FullShoppingCart.cs",
+              "RelativeDocumentMoniker": "Server\\Models\\FullShoppingCart.cs",
+              "ToolTip": "C:\\Users\\327737052\\Desktop\\project\\server\\Server\\Server\\Models\\FullShoppingCart.cs",
+              "RelativeToolTip": "Server\\Models\\FullShoppingCart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T18:05:42.754Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

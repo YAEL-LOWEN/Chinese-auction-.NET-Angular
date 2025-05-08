@@ -1,0 +1,68 @@
+<div class="form-container">
+    <form [formGroup]="frmDonor">
+        <div class="row form-group">
+            <div class="col col-4">
+                <label class="control-label">Name</label>
+
+            </div>
+            <div class="col">
+                <input pInputText formControlName="fullName" pSize="large" placeholder="שם התורם" class="form-control"
+                    [class.border-danger]="frmDonor.controls['fullName'].errors && frmDonor.controls['fullName'].touched" />
+
+            </div>
+        </div>
+        <div class="row form-group">
+            <div class="col col-4">
+                <label class="control-label">Email</label>
+                <div *ngIf="frmDonor.controls['email'].errors">
+                    <span *ngIf="frmDonor.controls['email'].errors['email']">Invalid email address</span>
+                </div>
+            </div>
+            <div class="col">
+                <input pInputText formControlName="email" pSize="large" placeholder="Email " class="form-control"
+                    [class.border-danger]="frmDonor.controls['email'].errors && frmDonor.controls['email'].touched" />
+
+            </div>
+        </div>
+
+
+        <div class="row form-group">
+            <div class="col col-4">
+                <label class="control-label"> number Id</label>
+                <div *ngIf="frmDonor.controls['numberID'].errors">
+                    <span *ngIf="frmDonor.controls['numberID'].errors['required']">This field is required </span>
+                    <span *ngIf="frmDonor.controls['numberID'].errors['pattern']">ID number must be 9 digits </span>
+                </div>
+            </div>
+            <div class="col">
+                <input pInputText formControlName="numberID" pSize="large" placeholder="number Id " class="form-control"
+                    [class.border-danger]="frmDonor.controls['numberID'].errors && frmDonor.controls['numberID'].touched" />
+            </div>
+        </div>
+
+
+        <div class="row form-group">
+            <div class="col col-4">
+                <label class="control-label"> phone number</label>
+                <div *ngIf="frmDonor.controls['phoneNumber'].errors">
+                    <span *ngIf="frmDonor.controls['phoneNumber'].errors['invalidPhone']">Invalid phone number</span>
+                </div>
+            </div>
+            <div class="col">
+                <input pInputText formControlName="phoneNumber" pSize="large" placeholder="טלפון" class="form-control"
+                    [class.border-danger]="frmDonor.controls['phoneNumber'].errors && frmDonor.controls['phoneNumber'].touched" />
+            </div>
+        </div>
+        <div class="row">
+            <div class="col">
+                <button pButton type="button" label="שמירה" (click)="save()" [disabled]="!frmDonor.valid"></button>
+            </div>
+            <div class="col">
+                <button pButton type="button" label="ביטול" (click)="cancel()"></button>
+            </div>
+        </div>
+
+
+    </form>
+    <p-toast></p-toast>
+</div>

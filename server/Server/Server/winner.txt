@@ -1,0 +1,108 @@
+02/01/2025 01:11:23: gift :car name of the win:Shira mail cf@example.com
+02/01/2025 01:11:23: gift :house name of the win:Tovi mail 12345@.com
+02/01/2025 01:11:23: gift :IRobot name of the win:Shira mail cf@example.com
+02/01/2025 01:11:23: gift :Tinko name of the win:Beni mail beni@gmail.com
+02/01/2025 01:11:23: gift : 300$ at svarovski name of the win:Tovi mail 12345@.com
+02/01/2025 01:11:23: gift :aa name of the win:Tovi mail 12345@.com
+02/01/2025 01:11:57: gift :car name of the win:Shira mail cf@example.com
+02/01/2025 01:11:57: gift :house name of the win:chani mail cc1234@gmail
+02/01/2025 01:11:57: gift :IRobot name of the win:Shira mail cf@example.com
+02/01/2025 01:11:57: gift :Tinko name of the win:Tovi mail 12345@.com
+02/01/2025 01:11:57: gift : 300$ at svarovski name of the win:Tovi mail 12345@.com
+02/01/2025 01:11:57: gift :aa name of the win:Tovi mail 12345@.com
+
+16/01/2025 14:38:29: gift :Car name of the win:Ester mail Ester@gmail.com
+16/01/2025 14:38:29: gift :IRobot name of the win:Ester mail Ester@gmail.com
+16/01/2025 14:38:29: gift :computer name of the win:Chani mail Chani@gmail.com
+16/01/2025 14:38:29: gift :home name of the win:Chani mail Chani@gmail.com
+16/01/2025 14:38:29: gift :ww name of the win:Chani mail Chani@gmail.com
+16/01/2025 14:38:29: gift :qq name of the win:Chani mail Chani@gmail.com
+16/01/2025 14:38:29: gift :gggggg name of the win:Chani mail Chani@gmail.com
+16/01/2025 14:38:29: gift :qwerty name of the win:Chani mail Chani@gmail.com
+16/01/2025 14:38:29: gift :lllllllllll name of the win:Chani mail Chani@gmail.com
+16/01/2025 14:38:29: gift :wwefrc name of the win:Chani mail Chani@gmail.com
+16/01/2025 14:38:29: gift :jhgj name of the win:Chani mail Chani@gmail.com
+19/01/2025 12:44:47: gift :Car name of the win:Chani mail Chani@gmail.com
+19/01/2025 12:44:47: gift :IRobot name of the win:Ester mail Ester@gmail.com
+19/01/2025 12:44:47: gift :computer name of the win:Chani mail Chani@gmail.com
+19/01/2025 12:44:47: gift :home name of the win:Chani mail Chani@gmail.com
+19/01/2025 12:44:47: gift :ww name of the win:Chani mail Chani@gmail.com
+19/01/2025 12:44:47: gift :qq name of the win:Chani mail Chani@gmail.com
+19/01/2025 12:44:47: gift :gggggg name of the win:Chani mail Chani@gmail.com
+19/01/2025 12:44:47: gift :qwerty name of the win:Chani mail Chani@gmail.com
+19/01/2025 12:44:47: gift :lllllllllll name of the win:Chani mail Chani@gmail.com
+19/01/2025 12:44:47: gift :wwefrc name of the win:Chani mail Chani@gmail.com
+19/01/2025 12:44:47: gift :jhgj name of the win:Chani mail Chani@gmail.com
+20/01/2025 21:29:21: gift :car name of the win:Tovi mail 12345@.com
+20/01/2025 21:29:22: gift :IRobot name of the win:Tovi mail 12345@.com
+20/01/2025 21:29:22: gift :computer name of the win:fdsf mail 18461@gmail.com
+20/01/2025 21:36:32: gift :car name of the win:Shira mail cf@example.com
+20/01/2025 21:36:33: gift :IRobot name of the win:Shira mail cf@example.com
+20/01/2025 21:42:01: gift :car name of the win:Tovi mail 12345@.com
+20/01/2025 21:42:02: gift :newBoren name of the win:wow mail a1234@gmail.com
+20/01/2025 21:43:41: gift :car name of the win:Shira mail cf@example.com
+20/01/2025 21:43:42: gift :IRobot name of the win:Shira mail cf@example.com
+20/01/2025 21:43:42: gift :computer name of the win:fdsf mail 18461@gmail.com
+20/01/2025 21:43:43: gift :vvv name of the win:wow mail a1234@gmail.com
+20/01/2025 21:43:43: gift :by name of the win:fdsf mail 18461@gmail.com
+20/01/2025 21:55:47: gift :IRobot name of the win:Tovi mail 12345@.com
+20/01/2025 21:56:37: gift :car name of the win:Tovi mail 12345@.com
+20/01/2025 22:09:34: gift :house name of the win:Tovi mail 12345@.com
+20/01/2025 22:09:38: gift :car name of the win:Shira mail cf@example.com
+20/01/2025 22:09:57: gift :newBoren name of the win:wow mail a1234@gmail.com
+20/01/2025 22:09:58: gift :aa name of the win:wow mail a1234@gmail.com
+20/01/2025 22:30:18: gift :house name of the win:Tovi mail 12345@.com
+20/01/2025 22:30:36: gift :Tinko name of the win:Tovi mail 12345@.com
+20/01/2025 22:30:39: gift :car name of the win:Tovi mail 12345@.com
+20/01/2025 22:55:26: gift :car name of the win:Shira mail cf@example.com
+20/01/2025 22:55:27: gift :IRobot name of the win:Shira mail cf@example.com
+20/01/2025 22:55:28: gift :aa name of the win:wow mail a1234@gmail.com
+21/01/2025 00:12:55: gift :IRobot name of the win:Tovi mail 12345@.com
+21/01/2025 00:12:57: gift :car name of the win:Shira mail cf@example.com
+21/01/2025 00:17:03: gift :house name of the win:Tovi mail 12345@.com
+21/01/2025 00:17:14: gift :car name of the win:Tovi mail 12345@.com
+21/01/2025 00:17:30: gift :vvv name of the win:wow mail a1234@gmail.com
+21/01/2025 00:25:51: gift :house name of the win:Tovi mail 12345@.com
+21/01/2025 00:25:54: gift :car name of the win:Shira mail cf@example.com
+21/01/2025 00:26:03: gift :Tinko name of the win:Tovi mail 12345@.com
+21/01/2025 20:27:46: Gift: car, Name of the winner: Tovi, Email: 12345@.com
+21/01/2025 20:27:46: Gift: IRobot, Name of the winner: Tovi, Email: 12345@.com
+21/01/2025 20:27:47: Gift:  300$ at svarovski, Name of the winner: Tovi, Email: 12345@.com
+21/01/2025 20:27:47: Gift: newBoren, Name of the winner: wow, Email: a1234@gmail.com
+21/01/2025 20:27:47: Gift: aa, Name of the winner: wow, Email: a1234@gmail.com
+21/01/2025 21:53:23: Gift: car, Name of the winner: Tovi, Email: 12345@.com
+21/01/2025 21:55:07: Gift: house, Name of the winner: Tovi, Email: 12345@.com
+21/01/2025 21:56:08: Gift: IRobot, Name of the winner: Tovi, Email: 12345@.com
+21/01/2025 21:58:21: Gift:  300$ at svarovski, Name of the winner: Tovi, Email: 12345@.com
+21/01/2025 21:58:27: Gift: Tinko, Name of the winner: Tovi, Email: 12345@.com
+21/01/2025 21:58:29: Gift: computer, Name of the winner: fdsf, Email: 18461@gmail.com
+21/01/2025 21:58:48: Gift: newBoren, Name of the winner: dayyyyyyyyyy, Email: dayyyyyyyyyy@gmail.com
+21/01/2025 22:28:18: Gift: car, Name of the winner: Tovi, Email: 12345@.com
+21/01/2025 22:33:15: Gift: car, Name of the winner: dayyyyyyyyyy, Email: dayyyyyyyyyy@gmail.com
+21/01/2025 22:33:57: Gift: house, Name of the winner: chani, Email: cc1234@gmail
+21/01/2025 22:33:58: Gift: IRobot, Name of the winner: Shira, Email: cf@example.com
+21/01/2025 22:34:02: Gift:  300$ at svarovski, Name of the winner: Tovi, Email: 12345@.com
+21/01/2025 22:34:02: Gift: Tinko, Name of the winner: Tovi, Email: 12345@.com
+21/01/2025 22:34:02: Gift: computer, Name of the winner: fdsf, Email: 18461@gmail.com
+21/01/2025 22:34:02: Gift: newBoren, Name of the winner: dayyyyyyyyyy, Email: dayyyyyyyyyy@gmail.com
+21/01/2025 22:34:02: Gift: vvv, Name of the winner: wow, Email: a1234@gmail.com
+21/01/2025 22:34:02: Gift: aa, Name of the winner: wow, Email: a1234@gmail.com
+21/01/2025 22:34:02: Gift: by, Name of the winner: string, Email: user@example.com
+22/01/2025 11:56:20: Gift: mazda, Name of the winner: Ester, Email: Ester@gmail.com
+22/01/2025 11:56:20: Gift: cadilac, Name of the winner: Shira, Email: Shira@gmail.com
+22/01/2025 11:56:20: Gift: fenri, Name of the winner: Chani, Email: Chani@gmail.com
+22/01/2025 11:56:20: Gift: bogati, Name of the winner: Ester, Email: Ester@gmail.com
+22/01/2025 11:56:20: Gift: mizubishi, Name of the winner: Chani, Email: Chani@gmail.com
+22/01/2025 11:56:20: Gift: nisan, Name of the winner: Shira, Email: Shira@gmail.com
+22/01/2025 11:56:20: Gift: yagoary, Name of the winner: Shira, Email: Shira@gmail.com
+22/01/2025 11:56:20: Gift: rolsroys, Name of the winner: Ester, Email: Ester@gmail.com
+22/01/2025 11:56:20: Gift: ferari, Name of the winner: Yael, Email: Yael@gmail.com
+22/01/2025 14:15:04: Gift: mazda, Name of the winner: Ester, Email: Ester@gmail.com
+22/01/2025 14:15:04: Gift: cadilac, Name of the winner: Yael, Email: Yael@gmail.com
+22/01/2025 14:15:04: Gift: fenri, Name of the winner: Chani, Email: Chani@gmail.com
+22/01/2025 14:15:04: Gift: bogati, Name of the winner: Shira, Email: Shira@gmail.com
+22/01/2025 14:15:04: Gift: mizubishi, Name of the winner: Chani, Email: Chani@gmail.com
+22/01/2025 14:15:04: Gift: nisan, Name of the winner: Shira, Email: Shira@gmail.com
+22/01/2025 14:15:04: Gift: yagoary, Name of the winner: Shira, Email: Shira@gmail.com
+22/01/2025 14:15:04: Gift: rolsroys, Name of the winner: Ester, Email: Ester@gmail.com
+22/01/2025 14:15:04: Gift: ferari, Name of the winner: Shira, Email: Shira@gmail.com

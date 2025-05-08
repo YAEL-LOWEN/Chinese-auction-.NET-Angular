@@ -1,0 +1,906 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\ProjecApi\\Server\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\services\\purchasservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\services\\purchasservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\repository\\shoppingcartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\repository\\shoppingcartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\services\\donorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\services\\donorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\services\\giftservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\services\\giftservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\services\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\services\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\services\\shoppingcartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\services\\shoppingcartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\repository\\giftrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\repository\\giftrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\repository\\donorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\repository\\donorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\repository\\ishoppingcartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\repository\\ishoppingcartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\repository\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\repository\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\repository\\purchasrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\repository\\purchasrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\controllers\\shoppingcartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\controllers\\shoppingcartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\logs\\log20250122.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\logs\\log20250122.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\controllers\\donorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\controllers\\donorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\controllers\\giftcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\controllers\\giftcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\controllers\\mailcontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\controllers\\mailcontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\controllers\\purchasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\controllers\\purchasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\winner.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\winner.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\services\\ishoppingcartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\services\\ishoppingcartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\logs\\log20250121.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\logs\\log20250121.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\logs\\log20250120.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\logs\\log20250120.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\custommiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\custommiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\services\\ipurchasservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\services\\ipurchasservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\services\\igiftservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\services\\igiftservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\services\\idonorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\services\\idonorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\services\\mailservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\services\\mailservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\services\\fileloggerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\services\\fileloggerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\services\\imailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\services\\imailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\repository\\idonorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\repository\\idonorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\repository\\igiftrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\repository\\igiftrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\repository\\ipurchasrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\repository\\ipurchasrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\models\\mailsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\models\\mailsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\models\\maildata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\models\\maildata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\models\\winnerdetalis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\models\\winnerdetalis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\models\\donor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\models\\donor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\models\\donorwithgifts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\models\\donorwithgifts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\models\\gift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\models\\gift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\winner||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\winner||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\models\\fullgift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\models\\fullgift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\models\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\models\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\models\\purchase\u0026buyer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\models\\purchase\u0026buyer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\models\\purchas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\models\\purchas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\models\\giftpurchase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\models\\giftpurchase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\migrations\\20250105125226_05012025.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\migrations\\20250105125226_05012025.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|e:\\projecapi\\server\\server\\models\\fullshoppingcart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF819C-1F45-4644-9E64-BE490DDA84CD}|Server\\Server.csproj|solutionrelative:server\\models\\fullshoppingcart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ShoppingCartRepository.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Repository\\ShoppingCartRepository.cs",
+              "RelativeDocumentMoniker": "Server\\Repository\\ShoppingCartRepository.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Repository\\ShoppingCartRepository.cs",
+              "RelativeToolTip": "Server\\Repository\\ShoppingCartRepository.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAADQAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-04T20:53:52.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GiftRepository.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Repository\\GiftRepository.cs",
+              "RelativeDocumentMoniker": "Server\\Repository\\GiftRepository.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Repository\\GiftRepository.cs",
+              "RelativeToolTip": "Server\\Repository\\GiftRepository.cs",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-04T21:38:09.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GiftService.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Services\\GiftService.cs",
+              "RelativeDocumentMoniker": "Server\\Services\\GiftService.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Services\\GiftService.cs",
+              "RelativeToolTip": "Server\\Services\\GiftService.cs",
+              "ViewState": "AgIAALMAAAAAAAAAAAAAAKEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T17:39:20.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "Server\\Services\\UserService.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Services\\UserService.cs",
+              "RelativeToolTip": "Server\\Services\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T13:48:45.156Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ShoppingCartService.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Services\\ShoppingCartService.cs",
+              "RelativeDocumentMoniker": "Server\\Services\\ShoppingCartService.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Services\\ShoppingCartService.cs",
+              "RelativeToolTip": "Server\\Services\\ShoppingCartService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-14T13:19:49.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PurchasService.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Services\\PurchasService.cs",
+              "RelativeDocumentMoniker": "Server\\Services\\PurchasService.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Services\\PurchasService.cs*",
+              "RelativeToolTip": "Server\\Services\\PurchasService.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-14T11:35:20.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "JwtTokenService.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Services\\JwtTokenService.cs",
+              "RelativeDocumentMoniker": "Server\\Services\\JwtTokenService.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Services\\JwtTokenService.cs",
+              "RelativeToolTip": "Server\\Services\\JwtTokenService.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAACAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-16T18:52:26.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DonorService.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Services\\DonorService.cs",
+              "RelativeDocumentMoniker": "Server\\Services\\DonorService.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Services\\DonorService.cs",
+              "RelativeToolTip": "Server\\Services\\DonorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T22:16:33.66Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Repository\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Server\\Repository\\UserRepository.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Repository\\UserRepository.cs",
+              "RelativeToolTip": "Server\\Repository\\UserRepository.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAACwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-08T15:18:03.462Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DonorRepository.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Repository\\DonorRepository.cs",
+              "RelativeDocumentMoniker": "Server\\Repository\\DonorRepository.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Repository\\DonorRepository.cs",
+              "RelativeToolTip": "Server\\Repository\\DonorRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T22:27:37.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "log20250122.txt",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Logs\\log20250122.txt",
+              "RelativeDocumentMoniker": "Server\\Logs\\log20250122.txt",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Logs\\log20250122.txt",
+              "RelativeToolTip": "Server\\Logs\\log20250122.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-01-22T08:24:13.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ShoppingCartController.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Controllers\\ShoppingCartController.cs",
+              "RelativeDocumentMoniker": "Server\\Controllers\\ShoppingCartController.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Controllers\\ShoppingCartController.cs",
+              "RelativeToolTip": "Server\\Controllers\\ShoppingCartController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T10:46:40.532Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IShoppingCartRepository.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Repository\\IShoppingCartRepository.cs",
+              "RelativeDocumentMoniker": "Server\\Repository\\IShoppingCartRepository.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Repository\\IShoppingCartRepository.cs",
+              "RelativeToolTip": "Server\\Repository\\IShoppingCartRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-21T14:26:51.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Repository\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Server\\Repository\\IUserRepository.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Repository\\IUserRepository.cs",
+              "RelativeToolTip": "Server\\Repository\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-16T12:57:57.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PurchasRepository.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Repository\\PurchasRepository.cs",
+              "RelativeDocumentMoniker": "Server\\Repository\\PurchasRepository.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Repository\\PurchasRepository.cs",
+              "RelativeToolTip": "Server\\Repository\\PurchasRepository.cs",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAAAG0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-16T12:37:47.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Server\\Controllers\\AuthController.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Server\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T10:46:50.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "User.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Server\\Models\\User.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Models\\User.cs",
+              "RelativeToolTip": "Server\\Models\\User.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-08T15:08:12.462Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "PurchaseController.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Controllers\\PurchaseController.cs",
+              "RelativeDocumentMoniker": "Server\\Controllers\\PurchaseController.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Controllers\\PurchaseController.cs",
+              "RelativeToolTip": "Server\\Controllers\\PurchaseController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T10:46:40.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DonorController.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Controllers\\DonorController.cs",
+              "RelativeDocumentMoniker": "Server\\Controllers\\DonorController.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Controllers\\DonorController.cs",
+              "RelativeToolTip": "Server\\Controllers\\DonorController.cs",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAAAAwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T22:16:33.628Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "GiftController.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Controllers\\GiftController.cs",
+              "RelativeDocumentMoniker": "Server\\Controllers\\GiftController.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Controllers\\GiftController.cs",
+              "RelativeToolTip": "Server\\Controllers\\GiftController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALwAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T10:46:40.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MailController .cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Controllers\\MailController .cs",
+              "RelativeDocumentMoniker": "Server\\Controllers\\MailController .cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Controllers\\MailController .cs",
+              "RelativeToolTip": "Server\\Controllers\\MailController .cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-18T21:59:42.897Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "winner.txt",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\winner.txt",
+              "RelativeDocumentMoniker": "Server\\winner.txt",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\winner.txt",
+              "RelativeToolTip": "Server\\winner.txt",
+              "ViewState": "AgIAADUAAAAAAAAAAAAAAFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-01-16T12:37:51.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IShoppingCartService.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Services\\IShoppingCartService.cs",
+              "RelativeDocumentMoniker": "Server\\Services\\IShoppingCartService.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Services\\IShoppingCartService.cs",
+              "RelativeToolTip": "Server\\Services\\IShoppingCartService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-14T13:20:03.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "log20250121.txt",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Logs\\log20250121.txt",
+              "RelativeDocumentMoniker": "Server\\Logs\\log20250121.txt",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Logs\\log20250121.txt",
+              "RelativeToolTip": "Server\\Logs\\log20250121.txt",
+              "ViewState": "AgIAAA8EAAAAAAAAAAAAAAwAAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-01-21T20:08:48.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "log20250120.txt",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Logs\\log20250120.txt",
+              "RelativeDocumentMoniker": "Server\\Logs\\log20250120.txt",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Logs\\log20250120.txt",
+              "RelativeToolTip": "Server\\Logs\\log20250120.txt",
+              "ViewState": "AgIAAJwCAAAAAAAAAAAAALYBAAB1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-01-20T20:02:42.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Server\\appsettings.Development.json",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\appsettings.Development.json",
+              "RelativeToolTip": "Server\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-01-05T12:46:24.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CustomMiddleware.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\CustomMiddleware.cs",
+              "RelativeDocumentMoniker": "Server\\CustomMiddleware.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\CustomMiddleware.cs",
+              "RelativeToolTip": "Server\\CustomMiddleware.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAQwEEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T08:07:02.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IPurchasService.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Services\\IPurchasService.cs",
+              "RelativeDocumentMoniker": "Server\\Services\\IPurchasService.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Services\\IPurchasService.cs",
+              "RelativeToolTip": "Server\\Services\\IPurchasService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAA0AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-16T13:05:56.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IGiftService.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Services\\IGiftService.cs",
+              "RelativeDocumentMoniker": "Server\\Services\\IGiftService.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Services\\IGiftService.cs",
+              "RelativeToolTip": "Server\\Services\\IGiftService.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAABEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-09T12:12:08.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Category.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Server\\Models\\Category.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Models\\Category.cs",
+              "RelativeToolTip": "Server\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-09T12:03:05.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IDonorService.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Services\\IDonorService.cs",
+              "RelativeDocumentMoniker": "Server\\Services\\IDonorService.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Services\\IDonorService.cs",
+              "RelativeToolTip": "Server\\Services\\IDonorService.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-04T20:53:23.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Services\\IUserService.cs",
+              "RelativeDocumentMoniker": "Server\\Services\\IUserService.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Services\\IUserService.cs",
+              "RelativeToolTip": "Server\\Services\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-21T15:36:20.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "MailService .cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Services\\MailService .cs",
+              "RelativeDocumentMoniker": "Server\\Services\\MailService .cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Services\\MailService .cs",
+              "RelativeToolTip": "Server\\Services\\MailService .cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAkwEMAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-18T22:02:10.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "FileLoggerService.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Services\\FileLoggerService.cs",
+              "RelativeDocumentMoniker": "Server\\Services\\FileLoggerService.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Services\\FileLoggerService.cs",
+              "RelativeToolTip": "Server\\Services\\FileLoggerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-21T15:17:26.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "IMailService.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Services\\IMailService.cs",
+              "RelativeDocumentMoniker": "Server\\Services\\IMailService.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Services\\IMailService.cs",
+              "RelativeToolTip": "Server\\Services\\IMailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-18T21:54:21.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "IDonorRepository.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Repository\\IDonorRepository.cs",
+              "RelativeDocumentMoniker": "Server\\Repository\\IDonorRepository.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Repository\\IDonorRepository.cs",
+              "RelativeToolTip": "Server\\Repository\\IDonorRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-04T20:51:42.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "IGiftRepository.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Repository\\IGiftRepository.cs",
+              "RelativeDocumentMoniker": "Server\\Repository\\IGiftRepository.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Repository\\IGiftRepository.cs",
+              "RelativeToolTip": "Server\\Repository\\IGiftRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAQwAkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-09T12:11:13.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "IPurchasRepository.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Repository\\IPurchasRepository.cs",
+              "RelativeDocumentMoniker": "Server\\Repository\\IPurchasRepository.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Repository\\IPurchasRepository.cs",
+              "RelativeToolTip": "Server\\Repository\\IPurchasRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-16T12:58:57.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Program.cs",
+              "RelativeDocumentMoniker": "Server\\Program.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Program.cs",
+              "RelativeToolTip": "Server\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T23:59:52.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "MailData.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Models\\MailData.cs",
+              "RelativeDocumentMoniker": "Server\\Models\\MailData.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Models\\MailData.cs",
+              "RelativeToolTip": "Server\\Models\\MailData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-18T21:51:12.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "MailSettings.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Models\\MailSettings.cs",
+              "RelativeDocumentMoniker": "Server\\Models\\MailSettings.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Models\\MailSettings.cs",
+              "RelativeToolTip": "Server\\Models\\MailSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-18T21:40:37.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\appsettings.json",
+              "RelativeDocumentMoniker": "Server\\appsettings.json",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\appsettings.json",
+              "RelativeToolTip": "Server\\appsettings.json",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-01-18T21:36:40.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Donor.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Models\\Donor.cs",
+              "RelativeDocumentMoniker": "Server\\Models\\Donor.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Models\\Donor.cs",
+              "RelativeToolTip": "Server\\Models\\Donor.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwBEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T22:22:29.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "WinnerDetalis.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Models\\WinnerDetalis.cs",
+              "RelativeDocumentMoniker": "Server\\Models\\WinnerDetalis.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Models\\WinnerDetalis.cs",
+              "RelativeToolTip": "Server\\Models\\WinnerDetalis.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T14:07:41.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "DonorWithGifts.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Models\\DonorWithGifts.cs",
+              "RelativeDocumentMoniker": "Server\\Models\\DonorWithGifts.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Models\\DonorWithGifts.cs",
+              "RelativeToolTip": "Server\\Models\\DonorWithGifts.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-03T00:11:36.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Gift.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Models\\Gift.cs",
+              "RelativeDocumentMoniker": "Server\\Models\\Gift.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Models\\Gift.cs",
+              "RelativeToolTip": "Server\\Models\\Gift.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-09T11:31:29.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "winner",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\winner",
+              "RelativeDocumentMoniker": "Server\\winner",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\winner",
+              "RelativeToolTip": "Server\\winner",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-01-16T12:38:00.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "FullGift.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Models\\FullGift.cs",
+              "RelativeDocumentMoniker": "Server\\Models\\FullGift.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Models\\FullGift.cs",
+              "RelativeToolTip": "Server\\Models\\FullGift.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T09:49:32.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Login.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Models\\Login.cs",
+              "RelativeDocumentMoniker": "Server\\Models\\Login.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Models\\Login.cs",
+              "RelativeToolTip": "Server\\Models\\Login.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T13:47:57.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Purchase\u0026Buyer.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Models\\Purchase\u0026Buyer.cs",
+              "RelativeDocumentMoniker": "Server\\Models\\Purchase\u0026Buyer.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Models\\Purchase\u0026Buyer.cs",
+              "RelativeToolTip": "Server\\Models\\Purchase\u0026Buyer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-12T17:00:46.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "GiftPurchase.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Models\\GiftPurchase.cs",
+              "RelativeDocumentMoniker": "Server\\Models\\GiftPurchase.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Models\\GiftPurchase.cs",
+              "RelativeToolTip": "Server\\Models\\GiftPurchase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-14T16:29:16.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Purchas.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Models\\Purchas.cs",
+              "RelativeDocumentMoniker": "Server\\Models\\Purchas.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Models\\Purchas.cs",
+              "RelativeToolTip": "Server\\Models\\Purchas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-14T12:51:15.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "20250105125226_05012025.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Migrations\\20250105125226_05012025.cs",
+              "RelativeDocumentMoniker": "Server\\Migrations\\20250105125226_05012025.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Migrations\\20250105125226_05012025.cs",
+              "RelativeToolTip": "Server\\Migrations\\20250105125226_05012025.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T12:52:27.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "FullShoppingCart.cs",
+              "DocumentMoniker": "E:\\ProjecApi\\Server\\Server\\Models\\FullShoppingCart.cs",
+              "RelativeDocumentMoniker": "Server\\Models\\FullShoppingCart.cs",
+              "ToolTip": "E:\\ProjecApi\\Server\\Server\\Models\\FullShoppingCart.cs",
+              "RelativeToolTip": "Server\\Models\\FullShoppingCart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T18:05:42.754Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+<p-toast />
+<div class="allButton">
+  <div>
+    <p-button class="openNew-button" severity="danger" label="New" icon="pi pi-plus" class="mr-2"
+      (onClick)="openNew()" />
+  </div>
+  <span class="p-input-icon-left">
+    <div class="search-container">
+      <input pInputText placeholder="Search" (focus)="showSelect = true" (blur)="hideSelect($event)"
+        (change)="onSearchChange($event)" class="search-input" />
+
+      <select [(ngModel)]="curselect" class="search-select" [class.visible]="showSelect">
+        <option value="name">Find by name </option>
+        <option value="email">Find by email </option>
+        <option value="gift">Find by Gift</option>
+      </select>
+      <i class="pi pi-search search-icon"></i>
+    </div>
+    <p-button label="" icon="pi pi-undo" [text]="true" [raised]="true" severity="danger" (onClick)="getData()"
+      class="clear-button" />
+  </span>
+</div>
+<p-table [value]="listDonor$" [tableStyle]="{ 'min-width': '60rem' }" dataKey="id" [expandedRowKeys]="expandedRows"
+  (onRowExpand)="handleRowExpand($event)" (onRowCollapse)="handleRowCollapse($event)">
+  <ng-template pTemplate="caption">
+    <div class="flex items-center justify-between">
+      <span class="text-xl font-bold">Donors</span>
+    </div>
+  </ng-template>
+
+  <ng-template pTemplate="header">
+    <tr>
+      <th> my gifts</th>
+      <th>Name</th>
+      <th>Email</th>
+      <th>Id</th>
+      <th>PhoneNumber</th>
+      <th>Action</th>
+      <th style="width: 8rem"></th>
+    </tr>
+  </ng-template>
+  <ng-template pTemplate="body" let-donor let-expanded="expanded">
+    <tr>
+      <td>
+        <p-button type="button" pRipple [pRowToggler]="donor" [text]="true" [rounded]="true" [plain]="true"
+          [icon]="expanded ? 'pi pi-chevron-down' : 'pi pi-chevron-right'" />
+      </td>
+      <td>{{ donor.fullName }}</td>
+      <td>{{ donor.email}}</td>
+      <td>{{ donor.numberID }}</td>
+      <td>{{ donor.phoneNumber }}</td>
+
+
+      <td>
+        <p-button icon="pi pi-pencil" class="mr-2" [rounded]="true" [outlined]="true" (click)="openEdit(donor.id)" />
+        <p-button icon="pi pi-trash" severity="danger" [rounded]="true" [outlined]="true" (click)="Delete(donor.id)" />
+      </td>
+    </tr>
+  </ng-template>
+  <ng-template pTemplate="rowexpansion" let-donor>
+    <tr>
+      <td colspan="6">
+        <div class="p-3">
+          <h5>Details for {{ donor.fullName }}</h5>
+          <div *ngFor="let item of myNameGift; let i = index">
+            <p>{{ item }}</p>
+          </div>
+
+        </div>
+      </td>
+    </tr>
+  </ng-template>
+  <ng-template pTemplate="footer">
+    In total, there are {{ listDonor$ ? listDonor$.length : 0 }} donor.
+  </ng-template>
+
+</p-table>
